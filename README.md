@@ -250,6 +250,15 @@ React Native · Expo SDK 53 · Supabase · React Navigation 7 · Reanimated · F
 
 FlexPrime is an independent student project and is **not officially affiliated with, endorsed by, or connected to FAST-NUCES** or its official Flex Student Portal. All data is sourced from official university portals and public resources. Always verify critical information through official university channels.
 
+It is an unofficial app, so use it at your own discretion and keep an eye on your account.
+
+---
+
+## Legal
+
+- [Privacy Policy](https://theflexprime.vercel.app/privacy.html)
+- [Terms of Service](https://theflexprime.vercel.app/terms.html)
+
 ---
 
 ## Contact & Support
