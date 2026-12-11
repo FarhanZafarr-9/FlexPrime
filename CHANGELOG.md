@@ -2,6 +2,52 @@
 
 All notable changes to FlexPrime are documented here, in reverse chronological order.
 
+## 2.9.5 — Clearer Refreshes, Tidier Screens & Resources (Dec 12, 2026)
+
+### Added
+
+- When a refresh has to reuse your saved copy, a short report now shows which parts came fresh and which were kept.
+- You can add a rechecking entry by hand right from the upload screen.
+- Education and the full profile now open together in a sheet instead of taking over the Contact section.
+- The badges on a professor now explain themselves when tapped.
+- Insights now has a Resources tab of its own.
+- Privacy Policy and Terms of Service now open inside the app, and onboarding asks you to agree before you start. No fine-print safari.
+
+### Improved
+
+- The Vs Average card now compares actual marks instead of percentages, so the gap reads the same way your marks do.
+- The refresh notice names the parts that came from your saved copy instead of saying "a few details".
+- Empty screens now start a proper full refresh when you tap their sync button.
+- Resource update sheets now show only the resource you are updating, plus a count of anything else waiting.
+- Sections now collapse and expand, so Contact stays open while reviews and extra profile details wait until you ask.
+- Free time is easier to read: each day says how many slots it has, and every window is labelled as free with a clear time.
+- Resource cards open to show the installed version, the new one, where it comes from, and how to download it.
+- Buttons across the app now share one smooth rounding motion, including Import, Check Mail, and Add Entry.
+
+### Fixed
+
+- Best-of categories now keep dropped assessments out of your obtained and remaining marks, so the totals stop inflating.
+- The old data notice now opens a short confirmation sheet and takes you to a manual sign-in instead of quietly trying an old session.
+- Resource updates now show up in Insights as proper system notifications, with an expandable body for the details.
+- The missing rechecking warning now waits until the official exam session has had time to settle, so it stops appearing too early.
+- The refresh button now asks before doing anything and only re-matches professors. It no longer fetches reviews behind your back.
+- Recent Changes now names the resource that changed instead of calling everything a system change.
+- Class alerts stop repeating their end-of-semester cleanup on every launch.
+- The semester card now shows the exam period first, then results once the papers are done.
+- Datesheets now pick the row that matches your section when the same course appears more than once.
+
+### Tweaked
+
+- The comparison line is shorter now. Less reading, same point.
+- The top tabs stay out of the way until there is something to switch between, then come back after your first entry.
+- Uploading a PDF and pasting rows now look like two separate choices, with a clear OR between them.
+- The paste tip has room to breathe, and the import and mail buttons now round smoothly when pressed.
+- Days in Free Time now open one at a time, with today ready first.
+- Review cards are tidier: the date sits up top and empty reactions no longer take up space.
+- Resource update checks now wait for the dashboard to settle and try again if the data is not ready yet.
+- Warning sheets now tint their icon to match the warning instead of borrowing the usual neutral look.
+- Saved-copy cards are a little softer and closer together, with a short subtitle under each title.
+
 ## 2.9.0 — Sharing, Datesheets & Tidy Timetables (Nov 25, 2026)
 
 ### Improved
