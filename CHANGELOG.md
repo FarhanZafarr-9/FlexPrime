@@ -2,6 +2,46 @@
 
 All notable changes to FlexPrime are documented here, in reverse chronological order.
 
+## 2.9.8 — Repeats, Lates & Tidy Marks (Dec 12, 2026)
+
+### Added
+
+- Repeat courses now have their own section on the Marks screen, so an old attempt never passes for the current one.
+- A failed or ungraded earlier attempt sits under Repeat Courses. A passed one moves to Improve Courses.
+- The repeat note in a subject now compares the earlier attempt with where the current one stands.
+- A late mark counts as attended now, with every two lates adding one absence.
+- Resource updates now post a notification once per version, so the same download is not announced on every launch.
+- App updates now appear in Insights as a proper system card, from available to ready.
+- The theme switcher now has Match System alongside Light and Dark.
+
+### Improved
+
+- Late lectures get their own amber state in the calendar, history, and insights instead of being counted as absences.
+- Lecture history is grouped by month, with a clear present, late, and absent summary at the top.
+- Attendance cards now show how many lectures a course should have by this point, and labs skip the first teaching week.
+- Finished subjects now show a short completion note instead of the usual at-risk nudge.
+- Instructors now refresh their details as reviews and bookmarks arrive, instead of holding the first snapshot.
+- Switching professors stays smooth while reviews sync in the background.
+- Background checks now compare the saved version with the remote one before saying anything, so only real changes reach you.
+
+### Fixed
+
+- Marks now read the grade from the semester you are viewing, not the last time you took the course.
+- Each subject now lands in one section only. A graded course can no longer show up under Not Yet Assessed too.
+- Category weightages that land a hair off a whole mark now settle on it, so item rows and totals stop disagreeing.
+- Pending grades like IP no longer make a course look finished.
+- The university figure and your own lecture record are now labelled plainly when they disagree.
+- Insight cards now give late marks their own clock icon and count, so they do not hide among absences.
+
+### Tweaked
+
+- Assessment categories carry a short plain-language line under the title, like Quick checks or Final paper.
+- The Relative tag is now a small bell-curve icon, with estimates drawn a little softer than confirmed grades.
+- Subject fine print starts collapsed, keeping the page calm until you want the details.
+- Once the semester ends, the attendance cards switch to a calm completed state.
+- Marks category headers have a little more room for their icon, and empty categories no longer feel cramped.
+- The Faculty bookmark button now fills its row instead of sitting at a fixed size.
+
 ## 2.9.5 — Clearer Refreshes, Tidier Screens & Resources (Dec 12, 2026)
 
 ### Added
