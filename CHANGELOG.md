@@ -2,6 +2,37 @@
 
 All notable changes to FlexPrime are documented here, in reverse chronological order.
 
+## 2.9.9 — Sync Report, Sharper Marks & Legal Access (Dec 14, 2026)
+
+### Added
+
+- The sign-in sheet now lists what changed since your last sync, so a toast is not the only place to catch it.
+- Changes are grouped by subject in a compact table, with marks and attendance on their own columns.
+- Each count now says whether it was added, adjusted or reallocated, with a small icon for each.
+- Privacy Policy and Terms of Service now open from the app status panel, alongside updates, changelog and support.
+
+### Improved
+
+- The change table keeps a fixed height, so the Continue button stays put whether there are two changes or eight.
+- Columns with nothing to report drop out instead of showing a row of dashes.
+- Long change lists end with a short more-subjects row instead of stretching the screen.
+- The sign-in sheet can show a few more sync steps at once before it starts trimming the list.
+- A repeated course now keeps the current attempt separate from the old grade.
+
+### Fixed
+
+- Best-of categories now use the same counted set Flex uses, so the category total stops reading lower or higher than the portal.
+- Rounded item weightages now settle on the intended whole mark without changing your actual marks.
+- The repeat note now turns amber or red when the current grade drops, instead of calling every retake an improvement.
+- Empty category columns no longer leave a cramped gap, and the category icons have a little more room.
+
+### Tweaked
+
+- App status buttons now use a softer dashed outline, and the legal links sit at the bottom of the panel.
+- The onboarding legal links now respond with the same rounded touch feedback as the rest of the app.
+
+> A much bigger update is being prepared for the new year. Until then, this release keeps the small pieces moving.
+
 ## 2.9.8 — Repeats, Lates & Tidy Marks (Dec 12, 2026)
 
 ### Added
