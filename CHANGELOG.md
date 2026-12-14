@@ -6,32 +6,40 @@ All notable changes to FlexPrime are documented here, in reverse chronological o
 
 ### Added
 
-- The sign-in sheet now lists what changed since your last sync, so a toast is not the only place to catch it.
-- Changes are grouped by subject in a compact table, with marks and attendance on their own columns.
-- Each count now says whether it was added, adjusted or reallocated, with a small icon for each.
+- The sign-in sheet now shows what changed since your last sync in a compact table, grouped by subject with marks and attendance columns.
 - Privacy Policy and Terms of Service now open from the app status panel, alongside updates, changelog and support.
 
 ### Improved
 
-- The change table keeps a fixed height, so the Continue button stays put whether there are two changes or eight.
-- Columns with nothing to report drop out instead of showing a row of dashes.
-- Long change lists end with a short more-subjects row instead of stretching the screen.
-- The sign-in sheet can show a few more sync steps at once before it starts trimming the list.
-- A repeated course now keeps the current attempt separate from the old grade.
+- Each count says whether it was added, adjusted or reallocated, so the numbers explain themselves.
+- If a column has nothing to report, it steps aside instead of showing a row of dashes.
+- A repeated course keeps its current attempt separate from the old grade, so the note compares the right pair.
+- Bookmarking a subject responds instantly, even in long lists, and bookmarked subjects show a small bookmark badge.
+- Each scheduled alert shows how long until it fires, so you can see what is coming up at a glance.
+- Material You dark mode gets a richer background and sharper card borders.
 
 ### Fixed
 
-- Best-of categories now use the same counted set Flex uses, so the category total stops reading lower or higher than the portal.
+- Best-of categories now match the portal total, so category marks stop reading lower or higher than expected.
 - Rounded item weightages now settle on the intended whole mark without changing your actual marks.
-- The repeat note now turns amber or red when the current grade drops, instead of calling every retake an improvement.
-- Empty category columns no longer leave a cramped gap, and the category icons have a little more room.
+- The repeat note now turns amber or red when your current grade drops, instead of calling every retake an improvement.
+- The sign-in success screen no longer fades out early, so you get to see the check before the dashboard appears.
+- The semester card counts from your own papers now, so other sections' exam dates no longer shift your countdown.
 
 ### Tweaked
 
-- App status buttons now use a softer dashed outline, and the legal links sit at the bottom of the panel.
-- The onboarding legal links now respond with the same rounded touch feedback as the rest of the app.
+- Long change lists end with a short more-subjects row instead of stretching the screen.
+- The whole subject card is tappable now with a ripple, not just the bookmark button.
+- The two notes at the top of Materials are now one, and only mention your matched count when something is missing.
+- Labels like Experimental and New now show as small icons on the row icon.
+- The accent color is greyed out while Material You is on, since your wallpaper picks the color.
+- During an exam break, the timetable shows a calm placeholder instead of day chips, classes and edit controls, and the clarification note stays hidden.
+- Timetable and Datesheet no longer carry their own update and clear options. Resource updates now have one home.
+- Loading placeholders stay visible on cards in every theme instead of blending into them.
+- The top menu no longer has Light Mode or Match System shortcuts, so theme changes stay in one place.
+- In the side menu, Timetable now comes before Datesheet, with Admit Card right after.
 
-> A much bigger update is being prepared for the new year. Until then, this release keeps the small pieces moving.
+> Big things are coming in the new year. This release is the warm-up, and a major update is on the way. Keep an eye on the changelog.
 
 ## 2.9.8 — Repeats, Lates & Tidy Marks (Dec 12, 2026)
 
