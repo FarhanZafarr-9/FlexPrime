@@ -8,6 +8,8 @@ All notable changes to FlexPrime are documented here, in reverse chronological o
 
 - The sign-in sheet now shows what changed since your last sync in a compact table, grouped by subject with marks and attendance columns.
 - Privacy Policy and Terms of Service now open from the app status panel, alongside updates, changelog and support.
+- Set a target grade for each course in Settings > Grading & Targets, then Marks Preview shows how many absolutes you still need to reach it.
+- The grade picker in Calculators can save a grade as that course's target, marks the current target with a small flag, and offers a menu action to set all selected grades as targets at once.
 
 ### Improved
 
@@ -17,6 +19,10 @@ All notable changes to FlexPrime are documented here, in reverse chronological o
 - Bookmarking a subject responds instantly, even in long lists, and bookmarked subjects show a small bookmark badge.
 - Each scheduled alert shows how long until it fires, so you can see what is coming up at a glance.
 - Material You dark mode gets a richer background and sharper card borders.
+- Target Grade now sits right beside your predicted grade in the performance grid, with a flag icon and an amber or red tone when the target slips out of reach.
+- Marking Progress now lives in Subject fine print, and the separate Target Grade selector below the performance grid is gone.
+- Each subject card on Marks now shows a small status icon for whether its grading scheme and target grade are both set, only one is set, or neither.
+- Grading Schemes is now Grading & Targets, with a target grade row for every course.
 
 ### Fixed
 
@@ -25,6 +31,7 @@ All notable changes to FlexPrime are documented here, in reverse chronological o
 - The repeat note now turns amber or red when your current grade drops, instead of calling every retake an improvement.
 - The sign-in success screen no longer fades out early, so you get to see the check before the dashboard appears.
 - The semester card counts from your own papers now, so other sections' exam dates no longer shift your countdown.
+- Relative targets now compare your current class average and marks as percentages, so the absolutes needed match where you actually stand.
 
 ### Tweaked
 
@@ -38,6 +45,8 @@ All notable changes to FlexPrime are documented here, in reverse chronological o
 - Loading placeholders stay visible on cards in every theme instead of blending into them.
 - The top menu no longer has Light Mode or Match System shortcuts, so theme changes stay in one place.
 - In the side menu, Timetable now comes before Datesheet, with Admit Card right after.
+- Subject cards on Marks are calmer now, with neutral backgrounds and borders while the grade badge, trend arrow and relative icon keep their color.
+- Assessment rows ripple in your theme color now, and Calculator grade boxes have slightly tighter corners with grade picker tiles that fill the sheet evenly.
 
 > Big things are coming in the new year. This release is the warm-up, and a major update is on the way. Keep an eye on the changelog.
 
