@@ -1,16 +1,22 @@
 # FlexPrime — Academic Companion for FASTians
 
-[![Download Latest APK](assets/badges/download-latest-v4.svg)](https://github.com/FarhanZafarr-9/FlexPrime/releases/latest)
-&nbsp;&nbsp;[![Version](https://img.shields.io/badge/Version-2.9.0-f5f5f5?style=for-the-badge&labelColor=1c1c1f)](https://github.com/FarhanZafarr-9/FlexPrime/releases)
-&nbsp;&nbsp;[![Platform](https://img.shields.io/badge/Platform-Android-f5f5f5?style=for-the-badge&logo=android&logoColor=f5f5f5&labelColor=1c1c1f)](https://github.com/FarhanZafarr-9/FlexPrime)
-&nbsp;&nbsp;[![Downloads](https://img.shields.io/github/downloads/FarhanZafarr-9/FlexPrime/latest/total?style=for-the-badge&label=Downloads&color=f5f5f5&labelColor=1c1c1f)](https://github.com/FarhanZafarr-9/FlexPrime/releases/latest)
-&nbsp;&nbsp;[![Total downloads](https://img.shields.io/github/downloads/FarhanZafarr-9/FlexPrime/total?style=for-the-badge&label=Total%20downloads&color=f5f5f5&labelColor=1c1c1f)](https://github.com/FarhanZafarr-9/FlexPrime/releases)
-&nbsp;&nbsp;[![View changelog](assets/badges/changelog-v4.svg)](CHANGELOG.md)
+<p align="center">
+  <img src="assets/images/icon.png" width="120" alt="FlexPrime app icon">
+</p>
 
-> 📖 **Version history:** [Full changelog](CHANGELOG.md) · [All releases](https://github.com/FarhanZafarr-9/FlexPrime/releases)
+| Info | Details | Open |
+| :--- | :--- | :--- |
+| **Download** | Latest installable APK · ~120 MB | [APK](https://github.com/FarhanZafarr-9/FlexPrime/releases/download/v2.0.0/FlexPrime.v2.0.0.apk) |
+| **Version** | 2.9.9 | [Release](https://github.com/FarhanZafarr-9/FlexPrime/releases/tag/v2.9.9) |
+| **Platform** | Android | [Repo](https://github.com/FarhanZafarr-9/FlexPrime) |
+| **Latest downloads** | 1k+ | [Release](https://github.com/FarhanZafarr-9/FlexPrime/releases/latest) |
+| **Total downloads** | 1.5k+ | [All](https://github.com/FarhanZafarr-9/FlexPrime/releases) |
+| **Changelog** | Latest entry: 2.9.9 | [Full history](CHANGELOG.md) |
 
-> **Built to give every FASTian the prime academic experience they deserve.**
-> Marks · Attendance · Timetable · Past Papers · Faculty Hub · Study Plans — faster, smarter, and more useful than the official portal.
+> [!NOTE]
+> **Built for every FASTian.** Marks, attendance, timetable, past papers, faculty hub and study plans — faster and smarter than the official portal.
+>
+> **About updates:** Version numbers change for larger releases. Smaller improvements and fixes arrive through the app itself, so you don't need a new APK for every change.
 
 ---
 
@@ -200,13 +206,13 @@ Everything the portal does, FlexPrime does faster. Everything it doesn't do — 
 
 ## Installation
 
-1. Download the latest APK from the [Releases Page](https://github.com/FarhanZafarr-9/FlexPrime/releases/latest)
+1. Download the [current APK (FlexPrime.v2.0.0.apk)](https://github.com/FarhanZafarr-9/FlexPrime/releases/download/v2.0.0/FlexPrime.v2.0.0.apk)
 2. Enable **Install from Unknown Sources** if prompted
 3. Install and launch — sign in with your university credentials
 4. Your data syncs automatically on first login
 
 > [!NOTE]
-> Older entries on the [Releases page](https://github.com/FarhanZafarr-9/FlexPrime/releases) are version-history records and **contain no APK**. Always download from the [Latest release](https://github.com/FarhanZafarr-9/FlexPrime/releases/latest).
+> The current installable APK is attached to the **v2.0.0** release; older entries are version-history records with no APK. Use the direct link in step 1 instead of browsing release assets.
 
 ### Or install with Obtainium
 
@@ -270,6 +276,10 @@ It is an unofficial app, so use it at your own discretion and keep an eye on you
 ---
 
 ## About
+
+<p align="center">
+  <img src="assets/images/adaptive-icon.png" width="72" alt="FlexPrime icon">
+</p>
 
 Made with ❤️ by Parzival — a solo passion project built late nights between classes and exams, started August 2025. If FlexPrime helped you, share it with a classmate.
 
